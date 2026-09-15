@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="$ dbt run --select +ezer: role = Data & AI Engineer, school = San Diego State University, location = San Diego, CA" width="800"/>
+  <img src="./assets/hero.svg" alt="$ dbt run --select +ezer: role = AI Engineer, school = San Diego State University, location = San Diego, CA" width="800"/>
 </p>
 
 <h3><code>$ dbt ls --resource-type model --select tag:stack</code></h3>
