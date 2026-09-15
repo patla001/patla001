@@ -26,8 +26,8 @@ mobile          apps           SwiftUI · Apple Vision · Android (Kotlin)
 
 <h3><code>$ cat contact.yml</code></h3>
 
-```yaml
-github: github.com/patla001
+<pre>
+github:   <a href="https://github.com/patla001">github.com/patla001</a>
+linkedin: <a href="https://www.linkedin.com/in/ezer-patlan/">linkedin.com/in/ezer-patlan</a>
 location: San Diego, CA
-# linkedin: linkedin.com/in/<your-handle>
-```
+</pre>
